@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "1.0.2"
+  version: "1.0.3"
 
 package:
   name: fremor
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fremor/fremor-${{ version }}.tar.gz
-  sha256: 29d3a3e79e1b3a445a30d29fa72364b878b8adc40c7f66ae549213d85842a2e0
+  sha256: 16ebe02c795e549ce87363251fe8e95a664e64feb84c3dbabec62a4f772ebf3b
 
 build:
   number: 0
